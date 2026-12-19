@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# C++ / CMake build outputs
+build/
+out/
+cmake-build-*/
+*.obj
+*.o
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# IDE
+.vscode/
+.vs/
+.idea/
+
+# OS and editor junk
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Local data archives and release bundle (attach these to GitHub Releases instead)
+raw.zip
+raw.7z
+*.7z
+Release.zip
